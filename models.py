@@ -11,4 +11,19 @@ class Item(Base):
     description= Column(String())
     price = Column(Float(), nullable=False)
 
+class Supplier(Base):
+    __tablename__= "Suppliers"
 
+    id = Column(Integer(), primary_key=True)
+    name= Column(String(),nullable=False)
+    location = Column(String())
+    phone = Column(Integer(), nullable=False)
+
+class Customer(Base):
+    __tablename__= "Customers"
+
+    id = Column(Integer(), primary_key=True)
+    name= Column(String(),nullable=False)
+    location = Column(String())
+    phone = Column(Integer(), nullable=False)
+    email = Column(String(), nullable=False)
